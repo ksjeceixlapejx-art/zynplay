@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ZynPlay</string>
+    <string name="home">Início</string>
+    <string name="live_tv">TV Ao Vivo</string>
+    <string name="movies">Filmes</string>
+    <string name="series">Séries</string>
+    <string name="lists">Lista</string>
+    <string name="add_list">Adicionar Lista</string>
+    <string name="m3u8_url">URL M3U8</string>
+    <string name="xc_api">XC API</string>
+    <string name="username">Usuário</string>
+    <string name="password">Senha</string>
+    <string name="server_url">URL do Servidor</string>
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="loading">Carregando...</string>
+    <string name="error_loading">Erro ao carregar</string>
+    <string name="no_lists">Nenhuma lista adicionada. Toque em "Lista" para adicionar.</string>
+    <string name="configuracoes">Configurações</string>
+    <string name="atualizar">Atualizar Agora</string>
+    <string name="versao_atual">Versão Atual</string>
+</resources>
